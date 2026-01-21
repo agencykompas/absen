@@ -1,0 +1,7 @@
+/* App-specific styles - Most styles are in src/styles/globals.css */
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
